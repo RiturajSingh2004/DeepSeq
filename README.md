@@ -454,3 +454,7 @@ Contributions are welcome! Areas for contribution:
 ---
 
 © 2025 Rituraj Singh | [GitHub](https://github.com/RiturajSingh2004) | [LinkedIn](https://linkedin.com/in/riturajsingh2004)
+
+## System Architecture
+
+![System Architecture](system_architecture_diagram.png)
